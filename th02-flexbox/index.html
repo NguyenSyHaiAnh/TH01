@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flexbox · Demo TH02</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="demo">
+      <nav class="menu">
+        <b>CSE122</b><a href="#">Bài học</a><a href="#">Tài nguyên</a
+        ><button>Đăng ký</button>
+      </nav>
+      <section class="cards">
+        <article class="card product">
+          <div
+            class="photo photo-one"
+            role="img"
+            aria-label="Bình gốm màu xanh lá"
+          ></div>
+          <span class="tag hot">Giảm 20%</span><span class="tag new">Mới</span
+          ><button
+            class="favorite"
+            aria-label="Thêm Bình gốm vào yêu thích"
+            aria-pressed="false"
+          >
+            ♡
+          </button>
+          <div class="body">
+            <small>ĐỒ GỐM · MÃ MG-01</small>
+            <h2>Bình gốm An Nhiên</h2>
+            <p>Gốm thủ công, men xanh rêu · 18 cm</p>
+            <div class="prices">
+              <del>420.000 ₫</del><strong>336.000 ₫</strong
+              ><span class="rating">★ 4,8</span>
+            </div>
+            <p class="stock">● Còn hàng</p>
+            <button class="buy" data-name="Bình gốm An Nhiên">
+              Thêm vào giỏ</button
+            ><button
+              class="quick"
+              data-name="Bình gốm An Nhiên"
+              data-description="Gốm thủ công, men xanh rêu. Mã MG-01 · 18 cm · 336.000 ₫"
+            >
+              Xem nhanh
+            </button>
+          </div>
+        </article>
+
+          <article class="card article">
+            <div
+              class="photo photo-two"
+              role="img"
+              aria-label="Bàn làm việc gỗ sáng cạnh cửa sổ"
+            ></div>
+            <div class="body">
+              <span class="tag">GÓC SỐNG</span>
+              <h2>Thiết kế góc làm việc gọn gàng</h2>
+              <p>
+                Một vài lựa chọn nhỏ giúp tạo không gian tập trung và thoải mái
+                hơn.
+              </p>
+              <small>Minh Anh · 12 tháng 11, 2026 · 5 phút đọc</small
+              ><a href="#bai-viet">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <article class="card profile">
+            <div class="avatar" aria-hidden="true">MA</div>
+            <div class="body">
+              <h2>Minh Anh</h2>
+              <p>
+                Nhà thiết kế sản phẩm · Chia sẻ về vật liệu bền vững và không
+                gian sống.
+              </p>
+              <a href="mailto:hello@example.test">Xem hồ sơ</a>
+            </div>
+          </article>
+
+          <article class="test">
+            <div>
+              This is new card
+            </div>
+            <button>click here for more</button>
+            <br>
+            <a href="#challenge">wanna try?</a>
+          </article>
+      </section>
+    </main>
+  </body>
+</html>
